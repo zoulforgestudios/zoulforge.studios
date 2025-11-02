@@ -1,0 +1,9 @@
+{
+  "name": "zoulforge-site",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "node-fetch": "^3.4.0"
+  }
+}
