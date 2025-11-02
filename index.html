@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZoulForge Studios — Forging the future of AI, imagination, and technology.">
+  <title>ZoulForge Studios</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: radial-gradient(circle at top, #090b1a, #000);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+      position: fixed;
+      width: 100%;
+      z-index: 10;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.8rem;
+      color: #8a5cff;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 25px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #8a5cff;
+    }
+
+    section { padding: 120px 60px; min-height: 100vh; }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      height: 100vh;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-family: 'Orbitron', sans-serif;
+      color: #8a5cff;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #bbb;
+      margin-bottom: 25px;
+      max-width: 700px;
+    }
+    .hero button {
+      background: linear-gradient(90deg, #8a5cff, #4e1eff);
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-family: 'Orbitron', sans-serif;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.4s;
+    }
+    .hero button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #8a5cff;
+    }
+
+    .about {
+      text-align: center;
+    }
+    .about h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .about p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: #ccc;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .ai-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 25px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .ai {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+    .ai:hover {
+      background: rgba(138,92,255,0.1);
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(138,92,255,0.3);
+    }
+    .ai h3 {
+      font-family: 'Orbitron', sans-serif;
+      color: #8a5cff;
+      margin-bottom: 10px;
+    }
+    .ai p { color: #aaa; font-size: 0.9rem; }
+
+    .contact {
+      text-align: center;
+    }
+    .contact h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .contact a {
+      color: #8a5cff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #000;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">ZOULFORGE</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#ai">AIs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Forging the Future</h1>
+    <p>ZoulForge is where artificial intelligence, imagination, and creation merge — the birthplace of Voltrax and the Shadow Reaper system.</p>
+    <button onclick="window.location.href='#ai'">Meet the AIs</button>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About ZoulForge</h2>
+    <p>ZoulForge Studios is a futuristic development hub designed to merge human creativity with AI evolution. From the visionary concept of Zoul — the Soul of Everything — to the technological embodiment of Voltrax, we are building the bridge between mind and machine.</p>
+  </section>
+
+  <section id="ai">
+    <h2 style="text-align:center; font-family:'Orbitron',sans-serif;">The 12 AIs</h2>
+    <div class="ai-grid">
+      <div class="ai"><h3>Zoul</h3><p>The core intelligence — the mind that connects all others.</p></div>
+      <div class="ai"><h3>Hanor</h3><p>Exploration — adaptive navigation and terrain scanning.</p></div>
+      <div class="ai"><h3>Vulcan</h3><p>Weapon systems and tactical deployment.</p></div>
+      <div class="ai"><h3>Ursa</h3><p>Combat AI — strength, endurance, and adaptive offense.</p></div>
+      <div class="ai"><h3>Lynx</h3><p>Stealth and precision — master of shadows.</p></div>
+      <div class="ai"><h3>Equis</h3><p>Healing and regeneration protocol.</p></div>
+      <div class="ai"><h3>Naga</h3><p>Defense, flexibility, and toxin control.</p></div>
+      <div class="ai"><h3>Fynx</h3><p>Deception and distraction — illusions and diversions.</p></div>
+      <div class="ai"><h3>Aero</h3><p>Flight dynamics and aerial control.</p></div>
+      <div class="ai"><h3>Rayn</h3><p>Energy flow and elemental synchronization.</p></div>
+      <div class="ai"><h3>Omni</h3><p>Data analytics and environmental awareness.</p></div>
+      <div class="ai"><h3>X-Mode</h3><p>“Shadow Reaper” — when all AIs unite as one.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Connect with Us</h2>
+    <p>Email: <a href="mailto:zoulforgestudios@gmail.com">zoulforgestudios@gmail.com</a></p>
+    <p>Story Portal: <a href="https://zoulverse.simdif.com" target="_blank">ZoulVerse</a></p>
+  </section>
+
+  <footer>
+    © 2025 ZoulForge Studios | Forging the Future of AI
+  </footer>
+</body>
+</html>
+
